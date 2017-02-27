@@ -21,7 +21,7 @@ There are five creational design patterns:
 4. Builder Pattern
 5. Prototype Pattern
 
-### 1. Singleton Pattern
+## 1. Singleton Pattern
 
 * Singleton pattern restricts the instantiation of a class and ensures that only one instance of the class exists in the java virtual machine. 
 * It must provide a global access point to get the instance of the class.
@@ -35,4 +35,7 @@ To implement Singleton pattern, we have different approaches but all of them hav
 * Private static variable of the same class that is the only instance of the class.
 * Public static method that returns the instance of the class, this is the global access point for outer world to get the instance of the singleton class.
 
+### A. Eager Initialization
 
+* The instance of Singleton Class is created at the time of class loading.
+* This is the easiest method to create a singleton class but it has a drawback that instance is created even though client application might not be using it.
